@@ -1,0 +1,132 @@
+[
+{
+"id": 1,
+"difficulty": "kolay",
+"question": "Bir ağdaki cihazlar arasında veri paketlerini ileten katman OSI modelinin hangi katmanıdır?",
+"choices": {
+"A": "Uygulama (Application)",
+"B": "Ağ (Network)",
+"C": "İletim (Transport)",
+"D": "Sunum (Presentation)"
+},
+"answer": "B",
+"explanation": "Ağ katmanı (3. katman) paket yönlendirme ve IP adresleme gibi işlevlerden sorumludur."
+},
+{
+"id": 2,
+"difficulty": "kolay",
+"question": "Güçlü bir parola oluştururken hangisi DOĞRU bir uygulamadır?",
+"choices": {
+"A": "Kısa ve yalnızca harflerden oluşan parola",
+"B": "Aynı parolayı tüm hizmetlerde kullanmak",
+"C": "Büyük/küçük harf, rakam ve özel karakter içeren uzun parola",
+"D": "Doğum tarihini ve isim kombinasyonunu kullanmak"
+},
+"answer": "C",
+"explanation": "Uzun ve karmaşık parolalar brute-force ve sözlük saldırılarına karşı daha dayanıklıdır."
+},
+{
+"id": 3,
+"difficulty": "kolay",
+"question": "Phishing (oltalama) saldırısının temel amacı nedir?",
+"choices": {
+"A": "Ağ trafiğini şifrelemek",
+"B": "Kullanıcıdan kimlik bilgileri veya hassas veri toplamak",
+"C": "Sunucu donanımını bozmak",
+"D": "Yazılım lisansını doğrulamak"
+},
+"answer": "B",
+"explanation": "Phishing e-postaları/siteleri kullanıcıları kandırıp kimlik bilgileri veya finansal veriler almayı hedefler."
+},
+{
+"id": 4,
+"difficulty": "orta",
+"question": "XSS (Cross-Site Scripting) açığına karşı en etkili savunma yöntemlerinden biri hangisidir?",
+"choices": {
+"A": "SQL sorgularını parametreleştirmek",
+"B": "Kullanıcı girdilerini uygun şekilde HTML encode/escape etmek",
+"C": "Dosya yüklemelerini tamamen engellemek",
+"D": "TLS kullanmamak"
+},
+"answer": "B",
+"explanation": "Girdi çıktıda gösterilmeden önce HTML encode edilirse, kötü amaçlı scriptlerin çalışması engellenir."
+},
+{
+"id": 5,
+"difficulty": "orta",
+"question": "Bir sistemde yetki yükseltme (privilege escalation) saldırısını tespit etmek için hangisi faydalı bir gösterge olabilir?",
+"choices": {
+"A": "Normal kullanıcı hesaplarının sık sık parola değiştirmesi",
+"B": "Beklenmeyen süreçlerin sistem yetkileriyle çalıştırılması ya da sudo loglarında anormal girişler",
+"C": "Günlük yedeklemelerinin başarılı olması",
+"D": "Güç tasarrufu modunun etkin olması"
+},
+"answer": "B",
+"explanation": "Beklenmeyen yüksek ayrıcalıklı işlemler veya sudo kullanımındaki anormallikler yetki yükseltmeyi işaret edebilir."
+},
+{
+"id": 6,
+"difficulty": "orta",
+"question": "TLS sertifikası doğrulaması sırasında kontrol edilenlerden biri hangisidir?",
+"choices": {
+"A": "Sertifikanın dosya boyutu",
+"B": "Sertifikanın geçerlilik tarihleri ve imza doğrulaması",
+"C": "Kullanıcının işletim sistemi sürümü",
+"D": "TCP port numarası"
+},
+"answer": "B",
+"explanation": "TLS doğrulaması sertifika imzasının geçerliliğini ve sertifikanın süre aralığını kontrol eder."
+},
+{
+"id": 7,
+"difficulty": "orta",
+"question": "SQL Injection saldırısını önlemek için hangisi en etkili uygulamalardan biridir?",
+"choices": {
+"A": "Kullanıcı girdilerini doğrudan SQL sorgusuna eklemek",
+"B": "Parametreli (prepared) sorgular veya ORM kullanmak",
+"C": "Veritabanını internete tamamen açık bırakmak",
+"D": "Sadece GET isteklerini kabul etmek"
+},
+"answer": "B",
+"explanation": "Parametreli sorgular kullanıldığında kullanıcı girdileri veri olarak ele alınır, sorgu yapısı değiştirilemez."
+},
+{
+"id": 8,
+"difficulty": "zor",
+"question": "RSA algoritmasında 'özel anahtarın' gizliliğinin bozulması en çok hangi riski doğurur?",
+"choices": {
+"A": "Ağ gecikmesinin artması",
+"B": "Dijital imza taklidi ve şifreli iletişimin çözülmesi",
+"C": "Aktif bir sunucunun kapanması",
+"D": "Dosya sisteminin bozulması"
+},
+"answer": "B",
+"explanation": "Özel anahtar açığa çıkarsa imzalar sahteleyebilir ve RSA ile şifrelenmiş veriler de çözülebilir."
+},
+{
+"id": 9,
+"difficulty": "zor",
+"question": "Bir kernel exploit'in (kernel düzeyinde açık) en tehlikeli sonucu genellikle hangisidir?",
+"choices": {
+"A": "Sadece uygulama performansının düşmesi",
+"B": "Sistemde kalıcı, yüksek ayrıcalıklı erişim (kernel/ root seviyesinde kontrol)",
+"C": "Sadece log dosyalarının büyümesi",
+"D": "Kullanıcı arayüzünün renginin değişmesi"
+},
+"answer": "B",
+"explanation": "Kernel seviyesinde exploitler saldırganın sistem üzerinde kalıcı ve en yüksek ayrıcalıklı kontrol elde etmesine izin verebilir."
+},
+{
+"id": 10,
+"difficulty": "zor",
+"question": "Diffie-Hellman anahtar değişim protokolünde 'man-in-the-middle' saldırısını önlemek için hangi ek mekanizma gereklidir?",
+"choices": {
+"A": "Anahtar büyüklüğünü küçültmek",
+"B": "Tarafların kimlik doğrulaması (ör. dijital imzalar veya sertifikalar)",
+"C": "Aynı gizli anahtı her oturumda kullanmak",
+"D": "UDP yerine TCP kullanmak"
+},
+"answer": "B",
+"explanation": "Diffie-Hellman kendisi kimlik doğrulaması sağlamaz; dijital imza veya sertifika ile doğrulama yapılmazsa MITM saldırısına açıktır."
+}
+]

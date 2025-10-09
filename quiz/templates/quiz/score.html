@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{%block content%}
+
+<h2>RESULT {{user.username}} </h2>
+<p>YOUR SCORE: {{score}} / 100 </p>
+
+
+<a href="{% url 'quiz' %}" class="btn btn-secondary">TRY AGAIN</a>
+{%endblock%}

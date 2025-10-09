@@ -1,0 +1,29 @@
+
+{% extends "base.html" %}
+
+
+{% block content %}
+<h2>Cyber Quiz</h2>
+
+<form action="" method="POST">
+  {% csrf_token %}
+  {% for q in questions %}
+    <p><strong>{{ forloop.counter }}. {{ q.question }}</strong></p>
+    {% for key, option in q.choices.items %}
+      <div class="form-check">
+        <input class="form-check-input" type="radio"
+               name="q{{ forloop.parentloop.counter }}"
+               value="{{ key }}"
+               id="q{{ forloop.parentloop.counter }}{{ key }}">
+        <label class="form-check-label" for="q{{ forloop.parentloop.counter }}{{ key }}">
+          {{ key }}: {{ option }}
+        </label>
+      </div>
+    {% endfor %}
+  {% endfor %}
+  <button type="submit" class="btn btn-primary mt-3">SUBMIT</button>
+</form>
+{% endblock %}
+
+
+
